@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Webix Tech LLC — We Grow Businesses. Period.</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NOISE OVERLAY -->
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════ NAVBAR -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-w">W</span>
+        <span>Webix<em>Tech</em></span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#wins">Results</a></li>
+        <li><a href="#engines">Services</a></li>
+        <li><a href="#proof">Proof</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact" class="nav__pill">Let's Talk</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════ HERO -->
+  <header class="hero" id="hero">
+    <div class="hero__left">
+      <div class="hero__tag reveal">Austin, TX · Since 2020</div>
+
+      <h1 class="hero__title">
+        <span class="hero__line reveal" data-d="0">WE DON'T</span>
+        <span class="hero__line hero__line--gold reveal" data-d="80">GUESS.</span>
+        <span class="hero__line reveal" data-d="160">WE GROW</span>
+        <span class="hero__line hero__line--stroke reveal" data-d="240">BUSINESSES.</span>
+      </h1>
+
+      <p class="hero__body reveal" data-d="340">
+        From invisible to undeniable. From stagnant to scaling.<br>
+        Webix Tech turns your digital presence into your most profitable asset — with results you can measure, margins you'll love, and growth that doesn't stop.
+      </p>
+
+      <div class="hero__ctas reveal" data-d="420">
+        <a href="#contact" class="btn btn--gold">Claim Your Growth Plan</a>
+        <a href="#engines" class="btn btn--outline">See What We Build →</a>
+      </div>
+
+      <div class="hero__trust reveal" data-d="500">
+        <div class="trust-item">
+          <span class="trust-num" data-target="500">0</span><span class="trust-sym">+</span>
+          <span class="trust-label">Businesses Scaled</span>
+        </div>
+        <div class="trust-sep"></div>
+        <div class="trust-item">
+          <span class="trust-num" data-target="97">0</span><span class="trust-sym">%</span>
+          <span class="trust-label">Client Retention Rate</span>
+        </div>
+        <div class="trust-sep"></div>
+        <div class="trust-item">
+          <span class="trust-num" data-target="4">0</span><span class="trust-sym">×</span>
+          <span class="trust-label">Average Revenue Lift</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__right" aria-hidden="true">
+      <div class="hero__visual">
+        <div class="vis__ring vis__ring--outer"></div>
+        <div class="vis__ring vis__ring--mid"></div>
+        <div class="vis__ring vis__ring--inner"></div>
+        <div class="vis__core">
+          <span class="vis__core-label">GROWTH</span>
+          <span class="vis__core-num">∞</span>
+        </div>
+        <div class="vis__dot vis__dot--1"></div>
+        <div class="vis__dot vis__dot--2"></div>
+        <div class="vis__dot vis__dot--3"></div>
+        <div class="vis__dot vis__dot--4"></div>
+        <div class="vis__dot vis__dot--5"></div>
+        <div class="vis__line vis__line--1"></div>
+        <div class="vis__line vis__line--2"></div>
+        <!-- Floating tags -->
+        <div class="vis__tag vis__tag--1">SEO #1</div>
+        <div class="vis__tag vis__tag--2">+340% ROI</div>
+        <div class="vis__tag vis__tag--3">Local Monopoly</div>
+        <div class="vis__tag vis__tag--4">Brand Authority</div>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span>scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════ TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>Revenue Growth</span><b>✦</b>
+      <span>SEO Dominance</span><b>✦</b>
+      <span>Web Conversion</span><b>✦</b>
+      <span>Brand Authority</span><b>✦</b>
+      <span>Paid Ads ROI</span><b>✦</b>
+      <span>Map Pack Monopoly</span><b>✦</b>
+      <span>Market Leadership</span><b>✦</b>
+      <span>Revenue Growth</span><b>✦</b>
+      <span>SEO Dominance</span><b>✦</b>
+      <span>Web Conversion</span><b>✦</b>
+      <span>Brand Authority</span><b>✦</b>
+      <span>Paid Ads ROI</span><b>✦</b>
+      <span>Map Pack Monopoly</span><b>✦</b>
+      <span>Market Leadership</span><b>✦</b>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════ WINS / OUTCOMES -->
+  <section class="wins" id="wins">
+    <div class="container">
+      <div class="wins__head reveal">
+        <span class="eyebrow">The Only Metric That Matters</span>
+        <h2 class="section-title">Your Success Is<br><em>Our Report Card.</em></h2>
+      </div>
+      <div class="wins__grid">
+        <div class="win-card reveal" data-d="0">
+          <div class="win-card__num">01</div>
+          <h3>More Paying Customers</h3>
+          <p>Not traffic. Not impressions. Actual humans who find you, trust you, and buy from you — on repeat.</p>
+          <div class="win-card__bar"><div class="win-card__fill" style="--w:88%"></div></div>
+        </div>
+        <div class="win-card reveal" data-d="80">
+          <div class="win-card__num">02</div>
+          <h3>Prices You're Proud Of</h3>
+          <p>A premium brand commands premium rates. Stop competing on price and start winning on value.</p>
+          <div class="win-card__bar"><div class="win-card__fill" style="--w:75%"></div></div>
+        </div>
+        <div class="win-card reveal" data-d="160">
+          <div class="win-card__num">03</div>
+          <h3>Authority in Your Market</h3>
+          <p>Own your city. Own your niche. Be the name everyone calls because you're simply the obvious choice.</p>
+          <div class="win-card__bar"><div class="win-card__fill" style="--w:92%"></div></div>
+        </div>
+        <div class="win-card reveal" data-d="240">
+          <div class="win-card__num">04</div>
+          <h3>Growth That Compounds</h3>
+          <p>Our systems don't stop when you sleep. They build momentum that makes every future dollar work harder.</p>
+          <div class="win-card__bar"><div class="win-card__fill" style="--w:95%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ SERVICES / ENGINES -->
+  <section class="engines" id="engines">
+    <div class="container">
+      <div class="engines__head reveal">
+        <span class="eyebrow">Five Growth Engines</span>
+        <h2 class="section-title">Every Tool We Use<br><em>Points at Your Revenue.</em></h2>
+        <p class="section-sub">We don't sell services. We engineer outcomes. Each engine below is designed to compound with the others — creating a growth flywheel that accelerates over time.</p>
+      </div>
+
+      <div class="engines__list">
+
+        <div class="engine reveal" data-d="0">
+          <div class="engine__left">
+            <span class="engine__idx">01</span>
+            <div class="engine__icon">⬡</div>
+          </div>
+          <div class="engine__content">
+            <div class="engine__meta">
+              <h3>Your Website Is Either Making You Rich — Or Costing You Customers.</h3>
+              <span class="engine__tag">Web Development</span>
+            </div>
+            <p>We build sites that close deals at 3am while you sleep. Every layout, every word, every button is architected to convert visitors into buyers with ruthless efficiency.</p>
+            <ul class="engine__results">
+              <li><span class="check">✓</span> Revenue funnels that guide every visitor to "yes"</li>
+              <li><span class="check">✓</span> Load speeds that keep Google and customers happy</li>
+              <li><span class="check">✓</span> Mobile-first design that converts on any screen</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="engine reveal" data-d="60">
+          <div class="engine__left">
+            <span class="engine__idx">02</span>
+            <div class="engine__icon">◈</div>
+          </div>
+          <div class="engine__content">
+            <div class="engine__meta">
+              <h3>Rank #1. Own Your Industry. Print Leads for Free.</h3>
+              <span class="engine__tag">Search Engine Optimisation</span>
+            </div>
+            <p>When you're the first result, you're the safe choice. We build organic authority that sends high-intent buyers to you on autopilot — and unlike ads, it doesn't stop the moment you pause spending.</p>
+            <ul class="engine__results">
+              <li><span class="check">✓</span> First-page rankings within 90 days</li>
+              <li><span class="check">✓</span> Cost-per-lead that drops every single month</li>
+              <li><span class="check">✓</span> Content that builds trust and closes before the call</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="engine reveal" data-d="120">
+          <div class="engine__left">
+            <span class="engine__idx">03</span>
+            <div class="engine__icon">◎</div>
+          </div>
+          <div class="engine__content">
+            <div class="engine__meta">
+              <h3>Own the Map. Be the Only Call They Make.</h3>
+              <span class="engine__tag">Google Business Profile</span>
+            </div>
+            <p>The Map Pack is where "right now" buyers live. We put you at the top — with reviews that sell, photos that convert, and listings that make clicking "Call" feel like the only logical move.</p>
+            <ul class="engine__results">
+              <li><span class="check">✓</span> Dominate the 3-pack in your city</li>
+              <li><span class="check">✓</span> Reviews engineered into your conversion funnel</li>
+              <li><span class="check">✓</span> Capture buyers the moment intent peaks</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="engine reveal" data-d="180">
+          <div class="engine__left">
+            <span class="engine__idx">04</span>
+            <div class="engine__icon">◇</div>
+          </div>
+          <div class="engine__content">
+            <div class="engine__meta">
+              <h3>Look Like a Million. Charge Like You're Worth It.</h3>
+              <span class="engine__tag">Branding & Identity</span>
+            </div>
+            <p>Cheap brands do cheap business. We build identities so sharp and cohesive that customers feel the quality before they read a single word — and pay premium prices because of it.</p>
+            <ul class="engine__results">
+              <li><span class="check">✓</span> Positioning that justifies higher prices immediately</li>
+              <li><span class="check">✓</span> Visual identity that makes every ad dollar work harder</li>
+              <li><span class="check">✓</span> Brand loyalty that turns buyers into advocates</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="engine reveal" data-d="240">
+          <div class="engine__left">
+            <span class="engine__idx">05</span>
+            <div class="engine__icon">⟁</div>
+          </div>
+          <div class="engine__content">
+            <div class="engine__meta">
+              <h3>$1 In. $5 Out. Scaled with Confidence, Not Hope.</h3>
+              <span class="engine__tag">Marketing & Paid Ads</span>
+            </div>
+            <p>We don't run ads and pray. We find the formula, prove it works, then scale it with the precision of a surgeon. Your ad budget becomes your most predictable growth lever.</p>
+            <ul class="engine__results">
+              <li><span class="check">✓</span> Data-driven campaigns with transparent ROAS</li>
+              <li><span class="check">✓</span> Retargeting that recovers lost revenue automatically</li>
+              <li><span class="check">✓</span> Full-funnel alignment — ads that actually convert</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ PROOF / COMPARISON -->
+  <section class="proof" id="proof">
+    <div class="container">
+      <div class="proof__head reveal">
+        <span class="eyebrow">The Honest Truth</span>
+        <h2 class="section-title">Most Agencies Sell You<br><em>Activity. We Sell Results.</em></h2>
+      </div>
+      <div class="proof__table reveal">
+        <div class="proof__col proof__col--them">
+          <h4 class="proof__col-title">
+            <span class="proof__badge proof__badge--bad">The Rest</span>
+          </h4>
+          <ul>
+            <li>Vanity metrics: impressions, clicks, "reach"</li>
+            <li>Cookie-cutter templates, zero strategy</li>
+            <li>Monthly reports nobody understands</li>
+            <li>Ads that burn budget without attribution</li>
+            <li>Sites that look pretty, convert terribly</li>
+            <li>Lock-in contracts, hidden fees</li>
+            <li>You chase them for updates</li>
+            <li>Competing on price forever</li>
+          </ul>
+        </div>
+        <div class="proof__col proof__col--us">
+          <h4 class="proof__col-title">
+            <span class="proof__badge proof__badge--good">Webix Tech</span>
+          </h4>
+          <ul>
+            <li>Revenue, leads, profit margins — real numbers</li>
+            <li>Custom-built strategy for your exact market</li>
+            <li>Clear dashboards: you see everything, always</li>
+            <li>Profitable ad systems you can scale confidently</li>
+            <li>Sites engineered to convert at every touchpoint</li>
+            <li>Performance-focused, transparent partnership</li>
+            <li>We proactively report your wins to you</li>
+            <li>Positioning that commands premium pricing</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ BOLD STATEMENT -->
+  <section class="statement">
+    <div class="container">
+      <blockquote class="statement__quote reveal">
+        <span>"</span>Your competitors are investing in their growth right now. Every day without a system is a day of compounding lost revenue. The best time to start was yesterday. The second best time is <em>today.</em><span>"</span>
+      </blockquote>
+      <div class="statement__attr reveal" data-d="200">— The Webix Tech Philosophy</div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ PROCESS -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="process__head reveal">
+        <span class="eyebrow">How We Work</span>
+        <h2 class="section-title">Precision. Speed.<br><em>No Guesswork.</em></h2>
+      </div>
+      <div class="process__track">
+        <div class="process__step reveal" data-d="0">
+          <div class="process__step-num">01</div>
+          <div class="process__step-body">
+            <h4>The Diagnosis</h4>
+            <p>We audit your current digital presence, identify exactly where revenue is leaking, and map the fastest path to measurable growth.</p>
+          </div>
+        </div>
+        <div class="process__step reveal" data-d="100">
+          <div class="process__step-num">02</div>
+          <div class="process__step-body">
+            <h4>The Blueprint</h4>
+            <p>A custom growth roadmap — not a template. We prioritize the highest-ROI moves first so you see results in weeks, not quarters.</p>
+          </div>
+        </div>
+        <div class="process__step reveal" data-d="200">
+          <div class="process__step-num">03</div>
+          <div class="process__step-body">
+            <h4>The Build</h4>
+            <p>Our team executes with surgical precision. Every deliverable is reviewed against one question: does this grow the business?</p>
+          </div>
+        </div>
+        <div class="process__step reveal" data-d="300">
+          <div class="process__step-num">04</div>
+          <div class="process__step-body">
+            <h4>The Compound</h4>
+            <p>We optimize, iterate, and scale. The longer we work together, the more powerful the engine becomes. Growth begets growth.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ CTA BLOCK -->
+  <section class="cta-block">
+    <div class="cta-block__bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="cta-block__inner reveal">
+        <span class="eyebrow eyebrow--light">Ready to Win?</span>
+        <h2 class="cta-block__title">Stop Watching Competitors<br>Grow. <em>Start Outranking Them.</em></h2>
+        <p class="cta-block__sub">One free strategy call. Zero fluff. We'll show you exactly what's holding your business back and what it takes to dominate your market in 90 days.</p>
+        <div class="cta-block__actions">
+          <a href="#contact" class="btn btn--gold btn--lg">Book My Free Strategy Call</a>
+          <span class="cta-block__note">No commitment. No hard sell. Just clarity.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__wrap">
+        <div class="contact__left reveal">
+          <span class="eyebrow">One Conversation Away</span>
+          <h2 class="section-title">Tell Us Your Goal.<br><em>We'll Map the Path.</em></h2>
+          <p>No pitch decks. No corporate runaround. Just a direct conversation about where you want to go — and an honest plan to get you there faster than you thought possible.</p>
+          <div class="contact__facts">
+            <div class="contact__fact">
+              <span class="contact__fact-icon">◈</span>
+              <div>
+                <strong>Austin, Texas</strong>
+                <span>5900 Balcones Dr Ste 15098, TX 78731</span>
+              </div>
+            </div>
+            <div class="contact__fact">
+              <span class="contact__fact-icon">◈</span>
+              <div>
+                <strong>hello@webixtechllc.com</strong>
+                <span>We reply within 4 business hours</span>
+              </div>
+            </div>
+            <div class="contact__fact">
+              <span class="contact__fact-icon">◈</span>
+              <div>
+                <strong>Your Needs, Our Priorities</strong>
+                <span>webixtechllc.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact__right reveal" data-d="150">
+          <form class="form" id="contactForm" novalidate>
+            <div class="form__row">
+              <div class="form__group">
+                <label>Full Name <span>*</span></label>
+                <input type="text" placeholder="Jane Smith" required />
+              </div>
+              <div class="form__group">
+                <label>Business Name</label>
+                <input type="text" placeholder="Smith & Co." />
+              </div>
+            </div>
+            <div class="form__group">
+              <label>Email Address <span>*</span></label>
+              <input type="email" placeholder="jane@smithco.com" required />
+            </div>
+            <div class="form__group">
+              <label>Monthly Revenue (approx.)</label>
+              <select>
+                <option value="">Select your current range...</option>
+                <option>Under $5,000 / month</option>
+                <option>$5,000 – $20,000 / month</option>
+                <option>$20,000 – $50,000 / month</option>
+                <option>$50,000 – $150,000 / month</option>
+                <option>$150,000+ / month</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label>What's Your #1 Growth Goal?</label>
+              <select>
+                <option value="">I want to...</option>
+                <option>Flood my pipeline with qualified leads</option>
+                <option>Rank #1 on Google in my city</option>
+                <option>Build a site that converts visitors to buyers</option>
+                <option>Dominate Google Maps locally</option>
+                <option>Launch ads that actually generate profit</option>
+                <option>Build a premium brand that commands higher prices</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label>Anything Else We Should Know?</label>
+              <textarea placeholder="Tell us about your business, competition, or biggest challenge..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn--gold btn--full">
+              Send My Growth Request <span class="btn__arrow">→</span>
+            </button>
+            <p class="form__note">We review every submission personally. Expect a reply within 4 hours.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">
+            <span class="nav__logo-w">W</span>
+            <span>Webix<em>Tech</em></span>
+          </a>
+          <p>Growth infrastructure for businesses that refuse to settle for average.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Instagram">In</a>
+            <a href="#" aria-label="Facebook">Fb</a>
+            <a href="#" aria-label="LinkedIn">Li</a>
+          </div>
+        </div>
+        <nav class="footer__nav">
+          <div class="footer__col">
+            <span>Services</span>
+            <a href="#engines">Web Development</a>
+            <a href="#engines">SEO</a>
+            <a href="#engines">Google Business</a>
+            <a href="#engines">Branding</a>
+            <a href="#engines">Paid Ads</a>
+          </div>
+          <div class="footer__col">
+            <span>Company</span>
+            <a href="#wins">Results</a>
+            <a href="#proof">Why Webix</a>
+            <a href="#process">Our Process</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Webix Tech LLC · Austin, TX · All rights reserved.</span>
+        <span>Your Needs, Our Priorities.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
